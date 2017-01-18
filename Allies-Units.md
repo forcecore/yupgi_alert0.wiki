@@ -3,6 +3,7 @@
 ## MLRS
 
 Allies have suffered from wave of armored vehicles from Soviets and invented this weapon. It shall rain steel!
+* https://youtu.be/yXXqQsBn5QM
 
 ## Dismantler
 
@@ -13,6 +14,7 @@ Allies spies have stolen the MAD technology and adapted it. Dismantler can send 
 ## Gun Turrent
 
 This structure now benefits from Allies' chrono technology :) The building an now jump forward (or back), if necessary.
+* https://youtu.be/ZxQ0XiiRVPs
 
 ## Pill Box
 
@@ -25,10 +27,12 @@ No chrono technology for this one. However, the garrison capacity has increased 
 ## Light Tank
 
 The HP buffed as medium tanks. The tank can also be repaired from the repair UI tool (works the same as structure repairs), right in the middle of battle field.
+* https://youtu.be/ve0DJSwe-CQ
 
 ## Anti Vehicle Mine
 
 The mine now works similar to Widow Mines from SC2. It now launches one missile per minute.
+* https://youtu.be/6bDS5HERA7E
 
 ## Tanya
 
