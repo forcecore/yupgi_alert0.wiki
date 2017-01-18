@@ -10,6 +10,18 @@ Allies spies have stolen the MAD technology and adapted it. Dismantler can send 
 
 # Modified Units
 
+## Gun Turrent
+
+This structure now benefits from Allies' chrono technology :) The building an now jump forward (or back), if necessary.
+
+## Pill Box
+
+This structure now benefits from Allies' chrono technology :) The building an now jump forward (or back), if necessary. No infantry garrison, though, as was in original RA1.
+
+## Cameo Pill Box
+
+No chrono technology for this one. However, the garrison capacity has increased to 5. No default infantry is given so that you must build and supply infantry units in order to use this defense structure.
+
 ## Light Tank
 
 The HP buffed as medium tanks. The tank can also be repaired from the repair UI tool (works the same as structure repairs), right in the middle of battle field.
@@ -25,3 +37,7 @@ Tanya can chronoshift herself with portable chrono belt.
 ## Chrono Destroyer
 
 Destroyers can chronoshift itself. Can be useful against Soviet submarines.
+
+## Helipad
+
+Now fixes helicopters automatically. Beware, the repair isn't free.
