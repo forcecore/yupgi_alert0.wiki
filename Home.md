@@ -8,5 +8,6 @@ Welcome to the Over Powerd Mod wiki!
 
 # Changes in Units
 
+* [[Common Changes]]
 * [[Soviet Units]]
 * [[Allies Units]]
