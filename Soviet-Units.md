@@ -3,6 +3,7 @@
 ## Volkov
 
 Volkov from Counterstrike mission "Soviet soldier Volkov and Chitzkoi". He is more OP than Allied Tanya.
+* https://youtu.be/uKaIC7TsC84
 
 ## Chitzkoi
 
@@ -15,12 +16,14 @@ The super tank from Aftermath's "Monster Tank Madness" mission. It has higher DP
 ## Nuclear MiG
 
 Constructed and rearmed at the Nuke Silo, this unit drops one parachuted nuclear bomb. Service Depots can repair this unit.
+* https://youtu.be/Po9ibwLgiE4
 
 # Modified Units
 
 ## Heavy Tank
 
 This tank is now equipped with portable iron curtain generator. It charges for 60 seconds and could be activated from deploy order (or F key) for 5 seconds.
+* https://youtu.be/4_-KrN6IYPU
 
 ## Iron Curtain
 
