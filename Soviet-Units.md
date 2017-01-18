@@ -12,9 +12,13 @@ Volkov's companion Chitzkoi (The Wonder Dog) is here too. However, Chitzkoi is l
 
 The super tank from Aftermath's "Monster Tank Madness" mission. It has higher DPS than regular Mammoth tanks and much tougher armor. Upon destruction, the unit's reactor explodes and leaves a powerful blast. Be careful of MAD tanks and Allied Dismantlers, as they deal damage in percentage of the health, even to this tank.
 
+## Nuclear MiG
+
+Constructed and rearmed at the Nuke Silo, this unit drops one parachuted nuclear bomb. Service Depots can repair this unit.
+
 # Modified Units
 
-## Heavy Tanks
+## Heavy Tank
 
 This tank is now equipped with portable iron curtain generator. It charges for 60 seconds and could be activated from deploy order (or F key) for 5 seconds.
 
@@ -25,3 +29,7 @@ Ever wanted to use the permanent Iron Curtain effect in RA3 Allies missions? Now
 ## Paradrop Support Power
 
 Drops 100 infantry units on to the battle field. To be exact, 20 x (4 x riflemen + 1 x rocket soldier).
+
+## Airfield
+
+Now fixes airplanes automatically. Beware, the repair isn't free.
