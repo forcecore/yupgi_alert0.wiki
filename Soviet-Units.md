@@ -1,0 +1,27 @@
+# New Units
+
+## Volkov
+
+Volkov from Counterstrike mission "Soviet soldier Volkov and Chitzkoi". He is more OP than Allied Tanya.
+
+## Chitzkoi
+
+Volkov's companion Chitzkoi (The Wonder Dog) is here too. However, Chitzkoi is less OP than Volkov as Chitzkoi's armore is None type. (None type armor gets 1000% more damage from Tesla weapons)
+
+## Super Tank
+
+The super tank from Aftermath's "Monster Tank Madness" mission. It has higher DPS than regular Mammoth tanks and much tougher armor. Upon destruction, the unit's reactor explodes and leaves a powerful blast. Be careful of MAD tanks and Allied Dismantlers, as they deal damage in percentage of the health, even to this tank.
+
+# Modified Units
+
+## Heavy Tanks
+
+This tank is now equipped with portable iron curtain generator. It charges for 60 seconds and could be activated from deploy order (or F key) for 5 seconds.
+
+## Iron Curtain
+
+Ever wanted to use the permanent Iron Curtain effect in RA3 Allies missions? Now you can! Building an iron curtain grants iron curtain effect around it. However, this enough power supply. Plus, the iron curtain itself doesn't get invincible.
+
+## Paradrop Support Power
+
+Drops 100 infantry units on to the battle field. To be exact, 20 x (4 x riflemen + 1 x rocket soldier).
