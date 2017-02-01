@@ -1,0 +1,39 @@
+# Ant Faction Overview
+
+* Ant factions have accelerated productions than other factions. You would get 100%, 50%, 33%, 25% (up to 25%) build time as if you are able to build simultaneously from multiple production buildings.
+* However, ant units are generally fragile and cost-ineffective.
+* In other RTS games, such factions need to expand aggressively as they need more ground control to get more resources.
+* However, in the mod, Ants don't need to, as you can BUILD blossom trees.
+
+## Ant Structures
+
+### Queen's Nest
+Built by deploying a Queen ant. Produces structures like other construction yards. However, unlike other factions, this buildings is also responsible for producing ground units.
+
+### Ant Hill
+Silos, for other factions. Also provides additional resource drop points for Drone ants.
+
+### Blossom Tree
+The ants can farm Tiberium with their stock shards as seeds :) Emits radiations around, providing not only resources but also defensive functionality.
+* The radiation damage stacks with Tiberium damage, so watch your step when entering Ant base.
+* RA1 era vehicles DON'T have Tiberium resistance!
+
+### Queen Ant
+Not actually structure but in the base construction queue, like RA3 Empire's core system. Queen ants deploy into Queen's nest.
+
+### Tunnel Network
+Works like Nydus Canals in Star Craft 1. However, in some way, it is also like GLA's Tunnel Network: you can designate primary exit. Any units entering non-primary terminal will pop out at the primary terminal.
+* https://www.youtube.com/watch?v=vJAdzWHeT-g
+
+## Small Ant Units (Produced at infantry tab)
+
+### Drone Ant
+Collects ore. They are cheaper ($500) than other factions' ore miners. However, they have less capacity and HP. These can also attack enemy units, although very weak.
+
+### Tiberian Fiend
+Anti air and anti infantry unit. Note that their ground damage is only comparable to that of Riflemen.
+
+## Large Ant Units (Produced at vehicle tab)
+
+### Warrior Ant
+Basic larger ant. They are more powerful than Drone ants. However, they are still not very effective against vehicles and structures.
