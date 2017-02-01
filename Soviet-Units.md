@@ -1,5 +1,9 @@
 # New Units
 
+## Desolator
+
+Desolator has powerful rad-beam weapon and rad-contamination AoE attack, as was in RA2.
+
 ## Volkov
 
 Volkov from Counterstrike mission "Soviet soldier Volkov and Chitzkoi". He is more OP than Allied Tanya.
