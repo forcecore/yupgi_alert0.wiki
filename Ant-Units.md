@@ -1,6 +1,6 @@
 # Ant Faction Overview
 
-* Ant factions have accelerated productions than other factions. You would get 100%, 50%, 33%, 25% (up to 25%) build time as if you are able to build simultaneously from multiple production buildings.
+* Ant factions have accelerated productions than other factions. You would get 100%, 50%, 33%, 25% (up to 25%) build time bonus as if you are able to build simultaneously from multiple production buildings.
 * However, ant units are generally fragile and cost-ineffective.
 * In other RTS games, such factions need to expand aggressively as they need more ground control to get more resources.
 * However, in the mod, Ants don't need to, as you can BUILD blossom trees.
