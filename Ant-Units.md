@@ -8,7 +8,7 @@
 ## Ant Structures
 
 ### Queen's Nest
-Built by deploying a Queen ant. Produces structures like other construction yards. However, unlike other factions, this buildings is also responsible for producing ground units.
+Built by deploying a Queen ant. Produces structures like other construction yards. However, unlike other factions, this buildings is also responsible for producing ground units. Also capable of refining and storing ore/gem/Tiberium.
 
 ### Ant Hill
 Silos, for other factions. Also provides additional resource drop points for Drone ants.
