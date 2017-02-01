@@ -3,6 +3,7 @@
 ## Desolator
 
 Desolator has powerful rad-beam weapon and rad-contamination AoE attack, as was in RA2.
+* https://youtu.be/PRd8HYrVCM8
 
 ## Volkov
 
