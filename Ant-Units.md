@@ -40,3 +40,4 @@ Basic larger ant. They are more powerful than Drone ants. However, they are stil
 
 ### Fire Ant
 Strong vs light vehicles, infantries and structures. They can burrow into the ground by issuing deploy command. While burrowed, they get additional protection and stronger firepower.
+* https://youtu.be/gksdQW04MRo
