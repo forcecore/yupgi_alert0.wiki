@@ -37,3 +37,6 @@ Anti air and anti infantry unit. Note that their ground damage is only comparabl
 
 ### Warrior Ant
 Basic larger ant. They are more powerful than Drone ants. However, they are still not very effective against vehicles and structures.
+
+### Fire Ant
+Strong vs light vehicles, infantries and structures. They can burrow into the ground by issuing deploy command. While burrowed, they get additional protection and stronger firepower.
