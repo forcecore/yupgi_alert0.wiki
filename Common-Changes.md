@@ -4,6 +4,10 @@
 
 Demo trucks can now be chronoshifted or iron-curtained!
 
+## MCV
+
+Now costs 3000 as in Kane's Wrath. Also like KW, they don't require Service Depots to build, as in this mod, everything gets blown up pretty easily.
+
 ## Construction Yard
 
 Construction Yard now provides minimap, as in C&C3. When you undeploy CY into MCV and have no other structures that provide minimap, the radar screen will be gone.
