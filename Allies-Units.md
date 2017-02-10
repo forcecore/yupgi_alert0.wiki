@@ -9,9 +9,10 @@ Allies have suffered from wave of armored vehicles from Soviets and invented thi
 
 Allies spies have stolen the MAD technology and adapted it. Dismantler can send harmonic destructive wave without having to charge, although weaker. Dismantlers deals damage in percentage, particularly useful against Soviet Super Tanks. The wide range of destructive wave is also useful for dismantling enemy base.
 
-## Chrono Harvester
+## Chrono Miner
 
 Not an RA2 chrono harvester. This over-powered harvester will chronoshift mined ore directly to the refinery!
+* https://youtu.be/BBBIkM_gZaA
 
 # Modified Units
 
