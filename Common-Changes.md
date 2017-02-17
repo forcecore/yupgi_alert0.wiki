@@ -1,5 +1,9 @@
 # Common Changes
 
+## Nuclear Radiation
+
+Nuclear weapons (nuke crates, nuke trucks, nuke migs and nuke super weapon) now leave radiation.
+
 ## Demo Truck
 
 Demo trucks can now be chronoshifted or iron-curtained!
