@@ -1,5 +1,9 @@
 # New Units
 
+## Labor Camp
+
+Labor camp can hold up to 5 infantry units inside, each of which granting 50 credits per period.
+
 ## Desolator
 
 Desolator has powerful rad-beam weapon and rad-contamination AoE attack, as was in RA2.
