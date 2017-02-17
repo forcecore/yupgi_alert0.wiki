@@ -2,7 +2,8 @@
 
 ## Labor Camp
 
-Labor camp can hold up to 5 infantry units inside, each of which granting 50 credits per period.
+Labor camp can hold up to 5 infantry units inside, each of which granting 50 credits per period. Requires Soviet Tech Center to build.
+* http://www.moddb.com/mods/over-powered-mod/videos/technicians-with-labor-camp#imagebox
 
 ## Desolator
 
