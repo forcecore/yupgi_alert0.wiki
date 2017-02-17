@@ -21,6 +21,9 @@ The ants can farm Tiberium with their stock shards as seeds :) Emits radiations 
 ### Queen Ant
 Not actually structure but in the base construction queue, like RA3 Empire's core system. Queen ants deploy into Queen's nest.
 
+### Evolution Chamber
+Tier 3 structure for Ants (Currently at tier 2, though). Responsible for **transforming** low tier units to build higher tier units.
+
 ### Tunnel Network
 Works like Nydus Canals in Star Craft 1. However, in some way, it is also like GLA's Tunnel Network: you can designate primary exit. Any units entering non-primary terminal will pop out at the primary terminal.
 * https://www.youtube.com/watch?v=vJAdzWHeT-g
@@ -41,3 +44,9 @@ Basic larger ant. They are more powerful than Drone ants. However, they are stil
 ### Fire Ant
 Strong vs light vehicles, infantries and structures. They can burrow into the ground by issuing deploy command. While burrowed, they get additional protection and stronger firepower.
 * https://youtu.be/gksdQW04MRo
+
+### Super Ant
+Not directly buildable but put 5 Warrior Ants into Evolution Chamber to obtain one. It has tougher armor, 5x HP, 5x damage efficiency against armor and buildings than warrior ants.
+
+### Hyper Ant
+Can be indirectly built by putting 2 Super Ants into Evolution Chamber. Physically same (same mobile speed, same HP, etc.) as super ants but fires electric zaps.
