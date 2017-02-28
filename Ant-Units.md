@@ -24,6 +24,9 @@ Not actually structure but in the base construction queue, like RA3 Empire's cor
 ### Evolution Chamber
 Tier 3 structure for Ants (Currently at tier 2, though). Responsible for **transforming** low tier units to build higher tier units.
 
+### Buzzer Hive
+This static defense spawns up to 4 ants that does sniper damage. They are good at drawing enemy fire.
+
 ### Tunnel Network
 Works like Nydus Canals in Star Craft 1. However, in some way, it is also like GLA's Tunnel Network: you can designate primary exit. Any units entering non-primary terminal will pop out at the primary terminal.
 * https://www.youtube.com/watch?v=vJAdzWHeT-g
