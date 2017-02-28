@@ -1,5 +1,9 @@
 # New Units
 
+## Kirov Aircraft Carrier
+
+This airborne aircraft carriers can carry up to 5 Migs. Although graphically small, these migs are exactly the same as ordinary migs: they have the same fire power, movement speed and HP.
+
 ## Labor Camp
 
 Labor camp can hold up to 5 infantry units inside, each of which granting 50 credits per period. Requires Soviet Tech Center to build.
