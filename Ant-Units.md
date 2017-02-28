@@ -49,4 +49,4 @@ Strong vs light vehicles, infantries and structures. They can burrow into the gr
 Not directly buildable but put 5 Warrior Ants into Evolution Chamber to obtain one. It has tougher armor, 5x HP, 5x damage efficiency against armor and buildings than warrior ants.
 
 ### Hyper Ant
-Can be indirectly built by putting 2 Super Ants into Evolution Chamber. Physically same (same mobile speed, same HP, etc.) as super ants but fires electric zaps.
+Can be indirectly built by putting 4 Fire Ants into Evolution Chamber. Physically same (same mobile speed, same HP, etc.) as super ants but fires electric zaps.
