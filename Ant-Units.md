@@ -11,7 +11,7 @@
 Built by deploying a Queen ant. Produces structures like other construction yards. However, unlike other factions, this buildings is also responsible for producing ground units. Also capable of refining and storing ore/gem/Tiberium.
 
 ### Ant Hill
-Silos, for other factions. Also provides additional resource drop points for Drone ants.
+Silos, for other factions. Also provides additional resource drop points for Drone ants. They don't provide sight (revealing of fog of war). They are not counted for victory condition either in short games.
 
 ### Blossom Tree
 The ants can farm Tiberium with their stock shards as seeds :) Emits radiations around, providing not only resources but also defensive functionality.
