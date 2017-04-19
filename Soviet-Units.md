@@ -34,6 +34,10 @@ Constructed and rearmed at the Nuke Silo, this unit drops one parachuted nuclear
 
 # Modified Units
 
+## M.A.D Tank
+
+Since M.A.D tanks damage other units around it, it was hard to defend the M.A.D tank until it accumulated enough destructive power. To tackle this problem, Soviets have deployed Super Saiyan Technicians to protect M.A.D tanks!
+
 ## Heavy Tank
 
 This tank is now equipped with portable iron curtain generator. It charges for 60 seconds and could be activated from deploy order (or F key) for 5 seconds.
