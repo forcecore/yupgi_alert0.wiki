@@ -37,6 +37,8 @@ Constructed and rearmed at the Nuke Silo, this unit drops one parachuted nuclear
 ## M.A.D Tank
 
 Since M.A.D tanks damage other units around it, it was hard to defend the M.A.D tank until it accumulated enough destructive power. To tackle this problem, Soviets have deployed Super Saiyan Technicians to protect M.A.D tanks!
+* https://youtu.be/IB6VqmZ0-So
+* https://www.youtube.com/watch?v=PcYbfmSSVpo : C&C's most useless units
 
 ## Heavy Tank
 
