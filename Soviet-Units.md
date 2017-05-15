@@ -35,6 +35,7 @@ Constructed and rearmed at the Nuke Silo, this unit drops one parachuted nuclear
 # Modified Units
 
 ## V2
+https://www.youtube.com/watch?v=PJb4L7PyyOo
 * Now fire two shots in burst
 * The missiles can be shot down by AA weapons, as V3 is in RA2.
 * Range increased by 2.
