@@ -34,6 +34,11 @@ Constructed and rearmed at the Nuke Silo, this unit drops one parachuted nuclear
 
 # Modified Units
 
+## V2
+* Now fire two shots in burst
+* The missiles can be shot down by AA weapons, as V3 is in RA2.
+* Range increased by 2.
+
 ## M.A.D Tank
 
 Since M.A.D tanks damage other units around it, it was hard to defend the M.A.D tank until it accumulated enough destructive power. To tackle this problem, Soviets have deployed Super Saiyan Technicians to protect M.A.D tanks!
