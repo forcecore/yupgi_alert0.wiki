@@ -52,5 +52,6 @@ Destroyers can chronoshift itself. Can be useful against Soviet submarines.
 Now fixes helicopters automatically. Beware, the repair isn't free.
 
 ## Combat Chinook
+https://www.youtube.com/watch?v=kiKwS83ZE6Q
 * Chinook is now upgraded and as point defense lasers that shoot down missiles (but not V2 missiles)
 * Passengers can fire their weapons from inside
