@@ -21,8 +21,13 @@ The ants can farm Tiberium with their stock shards as seeds :) Emits radiations 
 ### Queen Ant
 Not actually structure but in the base construction queue, like RA3 Empire's core system. Queen ants deploy into Queen's nest.
 
+### Vein Pit
+Tier 2 structure for ants. Like Yuri Grinders, it will refund 50% of your unit value and kill it.
+
 ### Evolution Chamber
-Tier 3 structure for Ants (Currently at tier 2, though). Responsible for **transforming** low tier units to build higher tier units.
+Tier 3 structure for Ants. Responsible for **transforming** low tier units to build higher tier units. Will Evolution Chamber with...
+  * 5 warrior ants = 1 super ant
+  * 4 fire ants = 1 hyper ant
 
 ### Buzzer Hive
 This static defense spawns up to 4 ants that does sniper damage. They are good at drawing enemy fire.
