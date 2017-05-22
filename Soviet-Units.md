@@ -57,7 +57,7 @@ Ever wanted to use the permanent Iron Curtain effect in RA3 Allies missions? Now
 
 ## Paradrop Support Power
 
-Drops 100 infantry units on to the battle field. To be exact, 20 x (4 x riflemen + 1 x rocket soldier).
+Drops 50 infantry units on to the battle field. To be exact, 10 x (4 x riflemen + 1 x rocket soldier).
 
 ## Airfield
 
