@@ -25,7 +25,7 @@ Not actually structure but in the base construction queue, like RA3 Empire's cor
 Tier 2 structure for ants. Like Yuri Grinders, it will refund 50% of your unit value and kill it.
 
 ### Evolution Chamber
-Tier 3 structure for Ants. Responsible for **transforming** low tier units to build higher tier units. Will Evolution Chamber with...
+Tier 3 structure for Ants. Responsible for **transforming** low tier units to build higher tier units. Fill Evolution Chamber with...
   * 5 warrior ants = 1 super ant
   * 4 fire ants = 1 hyper ant
 
