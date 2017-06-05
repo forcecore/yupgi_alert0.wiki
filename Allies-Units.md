@@ -19,6 +19,7 @@ Not an RA2 chrono harvester. This over-powered harvester will chronoshift mined 
 ## Medium Tank
 
 Now has railguns. Effectively 1.5x firepower buff. Looks cool though!
+* https://www.youtube.com/watch?v=7D8KoO-AGX0
 
 ## Gun Turrent
 
