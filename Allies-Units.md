@@ -16,6 +16,10 @@ Not an RA2 chrono harvester. This over-powered harvester will chronoshift mined 
 
 # Modified Units
 
+## Medium Tank
+
+Now has railguns. Effectively 1.5x firepower buff. Looks cool though!
+
 ## Gun Turrent
 
 This structure now benefits from Allies' chrono technology :) The building an now jump forward (or back), if necessary.
