@@ -66,4 +66,4 @@ Drops 50 infantry units on to the battle field. To be exact, 10 x (4 x riflemen 
 
 ## Airfield
 
-Now fixes airplanes automatically. Beware, the repair isn't free.
+Now fixes airplanes automatically. Beware, the repair isn't free. Can hold up to 4 aircraft.
