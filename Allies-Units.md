@@ -54,7 +54,7 @@ Destroyers can chronoshift itself. Can be useful against Soviet submarines.
 
 ## Helipad
 
-Now fixes helicopters automatically. Beware, the repair isn't free.
+Now fixes helicopters automatically. Beware, the repair isn't free. Can hold up to 4 helicopters.
 
 ## Combat Chinook
 https://www.youtube.com/watch?v=kiKwS83ZE6Q
