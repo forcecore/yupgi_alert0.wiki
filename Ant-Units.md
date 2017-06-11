@@ -36,6 +36,9 @@ This static defense spawns up to 4 ants that does sniper damage. They are good a
 Works like Nydus Canals in Star Craft 1. However, in some way, it is also like GLA's Tunnel Network: you can designate primary exit. Any units entering non-primary terminal will pop out at the primary terminal.
 * https://www.youtube.com/watch?v=vJAdzWHeT-g
 
+### McBurger Kong
+* This structure spawns Kong for free. Kong is the "epic unit" of Ants. If one Kong dies, another Kong is immediately respawned at McBurger Kong. However, it is more efficient to heal Kong at McBurger Kong by making Kong enter the building so that Kong can retain its experience level (rank).
+
 ## Small Ant Units (Produced at infantry tab)
 
 ### Drone Ant
