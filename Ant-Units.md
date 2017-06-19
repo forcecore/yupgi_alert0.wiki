@@ -36,7 +36,7 @@ Tier 3 structure for Ants. Responsible for **transforming** low tier units to bu
 This static defense spawns up to 4 ants that do sniper damage. They are good at drawing enemy fire.
 
 ### Tunnel Network
-Works like Nydus Canals in Star Craft 1. However, in some way, it is also like GLA's Tunnel Network: you can designate primary exit. Any units entering non-primary terminal will pop out at the primary terminal.
+Works like Nydus Canals in StarCraft 1. However, in some way, it is also like GLA's Tunnel Network: you can designate primary exit. Any units entering non-primary terminal will pop out at the primary terminal.
 * Rally from production/infested structures can be placed on this structure to transport units to other location.
 * https://www.youtube.com/watch?v=vJAdzWHeT-g
 
@@ -49,7 +49,12 @@ Works like Nydus Canals in Star Craft 1. However, in some way, it is also like G
 Collects ore. They are cheaper ($500) than other factions' ore miners. However, they have less capacity and HP. These can also attack enemy units, although very weak.
 
 ### Tiberian Fiend
-Anti air and anti infantry unit. Note that their ground damage is only comparable to that of Riflemen.
+Anti-air and anti-infantry unit. Note that their ground damage is only comparable to that of Riflemen.
+
+### Infester
+Can mind control up to three enemy or neutral units. If the infester dies, they are freed from control. They can also infest almost all neutral or enemy structures. If it is not infestable, it will be captured instead.
+
+* Infested structures spawn one Warrior Ant each 30 seconds. Infested structures belong to same "selection class". That is, if you select one of the infested structures then do type select to select from the whole map, then all the infested structures, no matter how they look, will be selected at once.
 
 ## Large Ant Units (Produced at vehicle tab)
 
@@ -57,7 +62,7 @@ Anti air and anti infantry unit. Note that their ground damage is only comparabl
 Basic larger ant. They are more powerful than Drone ants. However, they are still not very effective against vehicles and structures.
 
 ### Fire Ant
-Strong vs light vehicles, infantries and structures. They can burrow into the ground by issuing deploy command. While burrowed, they get additional protection and stronger firepower.
+Strong vs light vehicles, infantries, and structures. They can burrow into the ground by issuing deploy command. While burrowed, they get additional protection and stronger firepower.
 * https://youtu.be/gksdQW04MRo
 
 ### Super Ant
