@@ -8,7 +8,7 @@
 ## Ant Structures
 
 ### Queen's Nest
-Built by deploying a Queen ant. Produces structures like other construction yards. However, unlike other factions, this buildings is also responsible for producing ground units. Also capable of refining and storing ore/gem/Tiberium.
+Built by deploying a Queen ant. Produces structures like other construction yards. However, unlike other factions, this building is also responsible for producing ground units. Also capable of refining and storing ore/gem/Tiberium.
 
 ### Ant Hill
 Silos, for other factions. Also provides additional resource drop points for Drone ants, allowing ants to quickly harvest resources.
@@ -23,17 +23,21 @@ Not actually structure but in the base construction queue, like RA3 Empire's cor
 
 ### Vein Pit
 Tier 2 structure for ants. Like Yuri Grinders, it will refund 50% of your unit value and kill it.
+  * Rally from production/infested structures can be placed on this structure to automatically grind units.
 
 ### Evolution Chamber
 Tier 3 structure for Ants. Responsible for **transforming** low tier units to build higher tier units. Fill Evolution Chamber with...
   * 5 warrior ants = 1 super ant
   * 4 fire ants = 1 hyper ant
 
+  * Rally from production/infested structures can be placed on this structure to automatically evolve units.
+
 ### Buzzer Hive
-This static defense spawns up to 4 ants that does sniper damage. They are good at drawing enemy fire.
+This static defense spawns up to 4 ants that do sniper damage. They are good at drawing enemy fire.
 
 ### Tunnel Network
 Works like Nydus Canals in Star Craft 1. However, in some way, it is also like GLA's Tunnel Network: you can designate primary exit. Any units entering non-primary terminal will pop out at the primary terminal.
+* Rally from production/infested structures can be placed on this structure to transport units to other location.
 * https://www.youtube.com/watch?v=vJAdzWHeT-g
 
 ### McBurger Kong
