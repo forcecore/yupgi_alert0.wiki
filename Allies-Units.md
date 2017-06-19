@@ -14,6 +14,9 @@ Allies spies have stolen the MAD technology and adapted it. Dismantler can send 
 Not an RA2 chrono harvester. This over-powered harvester will chronoshift mined ore directly to the refinery! Requires Allied tech center to build. It an also teleport itself out of danger like Chrono Tanks.
 * https://youtu.be/BBBIkM_gZaA
 
+## Humvee
+Replaces Ranger. Humvee can contain 3 people and they can fire from inside like ZH humvee. Due to limitations Humvee's own weapon is removed.
+
 # Modified Units
 
 ## Medium Tank
