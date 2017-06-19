@@ -52,7 +52,7 @@ Collects ore. They are cheaper ($500) than other factions' ore miners. However, 
 Anti-air and anti-infantry unit. Note that their ground damage is only comparable to that of Riflemen.
 
 ### Infester
-This unit can mind control up to 3 enemy units. Even Super Tanks or Volkov. It can also infest or capture most structures in the game including civilian buildings. If the structure is larger than 2x1 then it will be infested.
+This unit uses toxin to manipulate (mind control) up to 3 enemy units. Even Super Tanks or Volkov. It can also infest or capture most structures in the game including civilian buildings. If the structure is larger than 2x1 then it will be infested.
 
 * Infested structures spawn one Warrior Ant each 30 seconds. Infested structures belong to same "selection class". That is, if you select one of the infested structures then do type select to select from the whole map, then all the infested structures, no matter how they look, will be selected at once.
 
