@@ -7,7 +7,7 @@ Allies have suffered from wave of armored vehicles from Soviets and invented thi
 
 ## Dismantler
 
-Allies spies have stolen the MAD technology and adapted it. Dismantler can send harmonic destructive wave without having to charge, although weaker. Dismantlers deals damage in percentage, particularly useful against Soviet Super Tanks. The wide range of destructive wave is also useful for dismantling enemy base.
+Allies spies have stolen the MAD technology and adapted it. Dismantler can send harmonic destructive wave without having to charge, although weaker. Dismantlers deals damage in percentage, particularly useful against Soviet Super Tanks. The wide range of destructive wave is also useful for dismantling enemy base. Immune to mind control.
 
 ## Chrono Miner
 
@@ -47,9 +47,9 @@ The HP buffed as medium tanks. The tank can also be repaired from the repair UI 
 The mine now works similar to Widow Mines from SC2. It now launches one missile per minute.
 * https://youtu.be/6bDS5HERA7E
 
-## Tanya
+## Cyborg Ninja Pirate Mecha Death Tanya
 
-Tanya can chronoshift herself with portable chrono belt.
+She's armed with Gatling guns that shoot faster on "channeling" (Anti-air capable!). Immune to mind control. She gets into mode 2 when she deploy, where she moves 1.5x faster, cloaked and gets airstrike designator. Immune to mind control.
 
 ## Chrono Destroyer
 
