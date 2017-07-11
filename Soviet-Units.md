@@ -21,16 +21,16 @@ Desolator has powerful rad-beam weapon and rad-contamination AoE attack, as was 
 
 ## Volkov
 
-Volkov from Counterstrike mission "Soviet soldier Volkov and Chitzkoi". He is more OP than Allied Tanya.
+Volkov from Counterstrike mission "Soviet soldier Volkov and Chitzkoi". He is more OP than Allied Tanya. Immune to mind control.
 * https://youtu.be/uKaIC7TsC84
 
 ## Chitzkoi
 
-Volkov's companion Chitzkoi (The Wonder Dog) is here too. However, Chitzkoi is less OP than Volkov as Chitzkoi's armore is None type. (None type armor gets 1000% more damage from Tesla weapons)
+Volkov's companion Chitzkoi (The Wonder Dog) is here too. However, Chitzkoi is less OP than Volkov as Chitzkoi's armore is None type. (None type armor gets 1000% more damage from Tesla weapons). Immune to mind control.
 
 ## Super Tank
 
-The super tank from Aftermath's "Monster Tank Madness" mission. It has higher DPS than regular Mammoth tanks and much tougher armor. Upon destruction, the unit's reactor explodes and leaves a powerful blast. Be careful of MAD tanks and Allied Dismantlers, as they deal damage in percentage of the health, even to this tank.
+The super tank from Aftermath's "Monster Tank Madness" mission. It has higher DPS than regular Mammoth tanks and much tougher armor. Upon destruction, the unit's reactor explodes and leaves a powerful blast. Be careful of MAD tanks and Allied Dismantlers, as they deal damage in percentage of the health, even to this tank. Immune to mind control.
 
 ## Nuclear MiG
 
