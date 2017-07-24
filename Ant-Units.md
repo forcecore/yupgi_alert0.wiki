@@ -73,3 +73,4 @@ Can be indirectly built by putting 4 Fire Ants into Evolution Chamber. Physicall
 
 ### Hydra
 Capable of attacks with PERCENT damage.
+* https://www.youtube.com/watch?v=sofc_gMRbDo
