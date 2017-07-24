@@ -40,8 +40,8 @@ Works like Nydus Canals in StarCraft 1. However, in some way, it is also like GL
 * Rally point from production/infested structures can be placed on this structure to transport units to other location.
 * https://www.youtube.com/watch?v=vJAdzWHeT-g
 
-### McBurger Kong
-* This structure spawns Kong for free. Kong is the "epic unit" of Ants. If one Kong dies, another Kong is immediately respawned at McBurger Kong. However, it is more efficient to heal Kong at McBurger Kong by making Kong enter the building so that Kong can retain its experience level (rank).
+### Church of Hydra
+* This structure spawns Hydra for free. Hydra is the "epic unit" of Ants. If one Hydra dies, another one is immediately respawned at this building. Although respawn costs nothing, it is more efficient to heal Hydra in here by issuing an enter order to the building so that Hydra can retain its experience level (rank).
 
 ## Small Ant Units (Produced at infantry tab)
 
@@ -52,7 +52,7 @@ Collects ore. They are cheaper ($500) than other factions' ore miners. However, 
 Anti-air and anti-infantry unit. Note that their ground damage is only comparable to that of Riflemen.
 
 ### Infester
-This unit uses toxin to manipulate (mind control) up to 3 enemy units. Even Super Tanks or Volkov. It can also infest or capture most structures in the game including civilian buildings. If the structure is larger than 2x1 then it will be infested.
+This unit uses the toxin to manipulate (mind control) up to 3 enemy units. Even Super Tanks or Volkov. It can also infest or capture most structures in the game including civilian buildings. If the structure is larger than 2x1 then it will be infested.
 
 * Infested structures spawn one Warrior Ant each 30 seconds. Infested structures belong to same "selection class". That is, if you select one of the infested structures then do type select to select from the whole map, then all the infested structures, no matter how they look, will be selected at once.
 
@@ -70,3 +70,6 @@ Not directly buildable but put 5 Warrior Ants into Evolution Chamber to obtain o
 
 ### Hyper Ant
 Can be indirectly built by putting 4 Fire Ants into Evolution Chamber. Physically same (same mobile speed, same HP, etc.) as super ants but fires electric zaps.
+
+### Hydra
+Capable of attacks with PERCENT damage.
