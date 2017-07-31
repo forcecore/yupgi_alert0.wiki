@@ -43,6 +43,10 @@ Works like Nydus Canals in StarCraft 1. However, in some way, it is also like GL
 ### Church of Hydra
 * This structure spawns Hydra for free. Hydra is the "epic unit" of Ants. If one Hydra dies, another one is immediately respawned at this building. Although respawn costs nothing, it is more efficient to heal Hydra in here by issuing an enter order to the building so that Hydra can retain its experience level (rank).
 
+### Termite Hill
+* Provides ant superweapon Termite Strike. Termite strike infects enemy structures with termite that deals damage over time, eventually killing the target structures. Repairing the structure can only delay the destruction and costs credits. A full repair from an engineer unit (human engineer or ant infector) can disinfect the structure.
+
+
 ## Small Ant Units (Produced at infantry tab)
 
 ### Drone Ant
