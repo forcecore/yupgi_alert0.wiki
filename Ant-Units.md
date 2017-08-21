@@ -59,10 +59,13 @@ Collects ore. They are cheaper ($500) than other factions' ore miners. However, 
 ### Tiberian Fiend
 Anti-air and anti-infantry unit. Note that their ground damage is only comparable to that of Riflemen.
 
-### Infester
-This unit uses the toxin to manipulate (mind control) up to 3 enemy units. Even Super Tanks or Volkov. It can also infest or capture most structures in the game including civilian buildings. If the structure is larger than 2x1 then it will be infested.
+### Mind Bender
+This unit uses a toxin to manipulate (mind control) enemy units. Only one unit can be controlled at a time.
 
-* Infested structures spawn one Warrior Ant each 30 seconds. Infested structures belong to same "selection class". That is, if you select one of the infested structures then do type select to select from the whole map, then all the infested structures, no matter how they look, will be selected at once.
+### Infester
+Ant version of Engineer. It can fully repair an ant structure instantly. It can "capture" human structures too. When it gets captured, it gets infested and spawns a Zombie periodically. Unlike human engineers, this unit can capture most structures in the game, including civilian structures.
+
+* Infested structures belong to same "selection class". That is, if you select one of the infested structures then do type select to select from the whole map, all the infested structures, no matter how they look, will be selected at once.
 
 ## Large Ant Units (Produced at vehicle tab)
 
