@@ -32,8 +32,8 @@ Tier 3 structure for Ants. Responsible for **transforming** low tier units to bu
 
   * Rally point from production/infested structures can be placed on this structure to automatically evolve units.
 
-### Buzzer Hive
-This static defense spawns up to 4 ants that do sniper damage. They are good at drawing enemy fire.
+### Firevent
+Tier 1 defense structure for ants.
 
 ### Tunnel Network
 Works like Nydus Canals in StarCraft 1. However, in some way, it is also like GLA's Tunnel Network: you can designate primary exit. Any units entering non-primary terminal will pop out at the primary terminal.
