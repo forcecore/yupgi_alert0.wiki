@@ -11,7 +11,7 @@ Allies spies have stolen the MAD technology and adapted it. Dismantler can send 
 
 ## Chrono Miner
 
-Not an RA2 chrono harvester. This over-powered harvester will chronoshift mined ore directly to the refinery! Requires Allied tech center to build. It an also teleport itself out of danger like Chrono Tanks.
+Requires Allied tech center to build. It can teleport itself back and forth between the refinery and ore field. Players can manually chronoshift it just like retular Chrono Tanks.
 * https://youtu.be/BBBIkM_gZaA
 
 ## Humvee
