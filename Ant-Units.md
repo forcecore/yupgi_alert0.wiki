@@ -65,6 +65,8 @@ This unit uses a toxin to manipulate (mind control) enemy units. Only one unit c
 ### Infester
 Ant version of Engineer. It can fully repair an ant structure instantly. It can "capture" human structures too. When it gets captured, it gets infested and spawns a Zombie periodically. Unlike human engineers, this unit can capture most structures in the game, including civilian structures.
 
+* Termite infected structures can be deinfected by this unit's repair ability.
+
 * Infested structures belong to same "selection class". That is, if you select one of the infested structures then do type select to select from the whole map, all the infested structures, no matter how they look, will be selected at once.
 
 ## Large Ant Units (Produced at vehicle tab)
