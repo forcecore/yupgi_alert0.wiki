@@ -46,6 +46,10 @@ Works like Nydus Canals in StarCraft 1. However, in some way, it is also like GL
 ### Termite Hill
 * Provides ant superweapon Termite Strike. Termite strike infects enemy structures with termite that deals damage over time, eventually killing the target structures. Repairing the structure can only delay the destruction and costs credits. A full repair from an engineer unit (human engineer or ant infector) can disinfect the structure.
 
+### Adrenaline Colony
+* Provides ant support power Adrenaline Explosion. Adrenaline Explosion enrages enemy/neutral units and makes them attack eachother, just like Rage Generator in Kane's Wrath or Chaos Drone in Yuri's Revenge.
+* https://www.youtube.com/watch?v=zDa8bFbBHsI
+
 
 ## Small Ant Units (Produced at infantry tab)
 
