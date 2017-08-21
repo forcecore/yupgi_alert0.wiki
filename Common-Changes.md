@@ -8,6 +8,10 @@ Nuclear weapons (nuke crates, nuke trucks, nuke migs and nuke super weapon) now 
 
 Demo trucks can now be chronoshifted or iron-curtained!
 
+## Engineer
+
+Termite infected structures can be disinfected by this unit's repair ability.
+
 ## MCV
 
 Now costs 3000 as in Kane's Wrath. Also like KW, they don't require Service Depots to build, as in this mod, everything gets blown up pretty easily.
