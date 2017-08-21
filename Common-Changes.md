@@ -19,3 +19,4 @@ Construction Yard now provides minimap, as in C&C3. When you undeploy CY into MC
 ## Radar Dome
 
 Also provides minimap, as before. Since CYs also provide minimap, Radar Dome's Fog of War radius is... conditionally buffed. Note that stealth detection range is not increased. To enable the buffed radar sight, "deploy" the radar dome. You need two more advanced power plants to sustain high power mode though.
+  * https://www.youtube.com/watch?v=EFjW0aGE_xY
